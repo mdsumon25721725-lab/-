@@ -1,0 +1,6 @@
+{
+  "name": "KajPay — Micro-Job & Digital Marketplace",
+  "description": "A bilingual micro-job and digital marketplace with One Account NID verification, a $1.00 job-posting bonus, dual wallets, escrow protection, and an admin control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
